@@ -16,9 +16,6 @@ It renders a 3D scene including:
 - **System.Drawing**  
 - **[OpenTK](https://opentk.net/)** – C# wrapper for OpenGL, OpenAL, and OpenCL (cross-platform).  
   Install via **NuGet** in Visual Studio 2022.
-- **Vector3, Matrix4, Quaternion** for 3D math and transformations  
-- Shader management for rendering with **vertex and fragment shaders**  
-- Texture loading and mapping  
 
 ---
 
@@ -34,7 +31,6 @@ It renders a 3D scene including:
   - Scaling: pyramids scaled to appear mountain-like  
 - **Lighting**
   - Phong shading: ambient, diffuse, specular
-  - Movable point light controlled via arrow keys  
   - Toggleable light on/off with `E` key  
 
 ---
