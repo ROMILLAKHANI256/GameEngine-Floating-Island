@@ -1,4 +1,4 @@
-# Assignment 6: Rendering a 3D Scene with Phong Lighting, Camera, and User Input
+#Floating Island Game Scene Mid-Term
 
 ## Overview
 This project is a simple **OpenGL 3D rendering setup using C# with OpenTK**.  
