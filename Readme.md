@@ -1,4 +1,4 @@
-#Floating Island Game Scene Mid-Term
+# Floating Island Game Scene Mid-Term
 
 ## Overview
 This project is a simple **OpenGL 3D rendering setup using C# with OpenTK**.  
